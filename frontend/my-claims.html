@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Claims - Lost and Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">Lost & Found</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="report-lost.html">Report Lost</a></li>
+            <li><a href="report-found.html">Report Found</a></li>
+            <li><a href="browse-items.html">Browse Items</a></li>
+            <li><a href="my-claims.html" class="active">My Claims</a></li>
+            <li><a href="admin.html">Admin</a></li>
+
+            <li id="loginNav">
+                <a href="login.html">Login</a>
+            </li>
+
+            <li id="registerNav">
+                <a href="register.html">Register</a>
+            </li>
+
+            <li id="logoutNav" style="display: none;">
+                <a href="#" id="logoutBtn">Logout</a>
+            </li>
+        </ul>
+
+    </nav>
+
+
+    <section class="browse-section">
+
+        <h1>My Claim Requests</h1>
+        <p>View the status of your submitted claim requests.</p>
+
+        <div id="claimsContainer"></div>
+
+        <a href="browse-items.html">Back to Browse Items</a>
+
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Lost & Found Management System. All Rights Reserved.</p>
+        <p>Developed for College Campus Use</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" title="Back to Top">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+
+</body>
+
+</html>

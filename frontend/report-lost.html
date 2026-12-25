@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Lost Item</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">Lost & Found</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="report-lost.html" class="active">Report Lost</a></li>
+        <li><a href="report-found.html">Report Found</a></li>
+        <li><a href="browse-items.html">Browse Items</a></li>
+        <li><a href="my-claims.html">My Claims</a></li>
+        <li><a href="admin.html">Admin</a></li>
+
+        <li id="loginNav">
+            <a href="login.html">Login</a>
+        </li>
+
+        <li id="registerNav">
+            <a href="register.html">Register</a>
+        </li>
+
+        <li id="logoutNav" style="display: none;">
+            <a href="#" id="logoutBtn">Logout</a>
+        </li>
+    </ul>
+
+</nav>
+
+    <section class="report-section">
+
+        <h1>Report a Lost Item</h1>
+
+        <p>Provide the details of the item you lost.</p>
+
+        <form id="lostItemForm">
+            <p id="successMessage" class="success-message"></p>
+
+            <label for="itemName">Item Name</label>
+            <input type="text" id="itemName" placeholder="Example: Black Wallet" required>
+
+            <label for="category">Category</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Documents">Documents</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Books">Books</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="description">Item Description</label>
+            <textarea id="description" placeholder="Describe your lost item..." required></textarea>
+
+            <label for="location">Where did you lose it?</label>
+            <input type="text" id="location" placeholder="Example: College Library" required>
+
+            <label for="date">Date Lost</label>
+            <input type="date" id="date" required>
+
+            <label for="photo">Upload Item Photo</label>
+            <input type="file" id="photo" accept="image/*">
+
+            <button type="submit">Submit Lost Item Report</button>
+
+        </form>
+
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Lost & Found Management System. All Rights Reserved.</p>
+        <p>Developed for College Campus Use</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" title="Back to Top">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+
+</body>
+
+</html>

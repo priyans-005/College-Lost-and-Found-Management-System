@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Browse Lost Items</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">Lost & Found</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="report-lost.html">Report Lost</a></li>
+            <li><a href="report-found.html">Report Found</a></li>
+            <li><a href="browse-items.html" class="active">Browse Items</a></li>
+            <li><a href="my-claims.html">My Claims</a></li>
+            <li><a href="admin.html">Admin</a></li>
+
+            <li id="loginNav">
+                <a href="login.html">Login</a>
+            </li>
+
+            <li id="registerNav">
+                <a href="register.html">Register</a>
+            </li>
+
+            <li id="logoutNav" style="display: none;">
+                <a href="#" id="logoutBtn">Logout</a>
+            </li>
+        </ul>
+
+    </nav>
+
+    <!-- Browse Items Section -->
+    <section class="browse-section">
+
+        <h1>All Reported Items</h1>
+
+        <p>Browse items reported lost and found by students.</p>
+
+        <!-- Search Bar -->
+        <input type="text" id="searchInput" placeholder="Search items by name...">
+        <select id="typeFilter">
+            <option value="All">All Items</option>
+            <option value="Lost">Lost Items</option>
+            <option value="Found">Found Items</option>
+        </select>
+        <select id="sortFilter">
+            <option value="Newest">Newest First</option>
+            <option value="Oldest">Oldest First</option>
+        </select>
+
+        <!-- All Lost and Found Items -->
+        <div id="itemsContainer" class="items-container">
+            <div class="loader"></div>
+        </div>
+        <!-- Item Details Modal -->
+        <div id="itemModal" class="modal">
+
+            <div class="modal-content">
+
+                <span id="closeModal" class="close-modal">&times;</span>
+
+                <div id="modalDetails"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- My Claims Link -->
+    <a href="my-claims.html">My Claims</a>
+
+    <!-- AI Matching Section -->
+    <section class="browse-section">
+
+        <h1>Lost and Found Matching</h1>
+
+        <p>
+            Find possible matches between lost and found items.
+        </p>
+
+        <button id="findMatchesBtn">
+            Find Possible Matches
+        </button>
+
+        <div id="matchResults"></div>
+
+    </section>
+
+    <!-- JavaScript File -->
+    <footer class="footer">
+        <p>© 2026 Lost & Found Management System. All Rights Reserved.</p>
+        <p>Developed for College Campus Use</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" title="Back to Top">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+
+</body>
+
+</html>

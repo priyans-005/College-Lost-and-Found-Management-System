@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Lost and Found System</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+<nav class="navbar">
+
+    <div class="logo">
+        Lost & Found
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="report-lost.html">Report Lost</a></li>
+        <li><a href="report-found.html">Report Found</a></li>
+        <li><a href="browse-items.html">Browse Items</a></li>
+        <li><a href="my-claims.html">My Claims</a></li>
+        <li><a href="admin.html">Admin</a></li>
+
+        <li id="loginNav">
+            <a href="login.html">Login</a>
+        </li>
+
+        <li id="registerNav">
+            <a href="register.html">Register</a>
+        </li>
+
+        <li id="logoutNav" style="display: none;">
+            <a href="#" id="logoutBtn">Logout</a>
+        </li>
+    </ul>
+
+</nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Lost Something? Found Something?</h1>
+
+        <p>
+            A smart college platform to report lost belongings
+            and help reunite items with their rightful owners.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="report-lost.html" class="lost-btn">
+                Report Lost Item
+            </a>
+
+            <a href="report-found.html" class="found-btn">
+                Report Found Item
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+
+        <h2>How It Works</h2>
+
+        <div class="steps">
+
+            <div class="step">
+                <h3>1. Report an Item</h3>
+                <p>Report your lost or found belongings.</p>
+            </div>
+
+            <div class="step">
+                <h3>2. AI Matching</h3>
+                <p>Our system identifies possible matching items.</p>
+            </div>
+
+            <div class="step">
+                <h3>3. Recover Your Item</h3>
+                <p>Verify ownership and get your belongings back.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>College Lost and Found Management System</p>
+        <p>Helping students reconnect with their belongings.</p>
+    </footer>
+
+
+    <!-- Connect JavaScript file -->
+    <footer class="footer">
+        <p>© 2026 Lost & Found Management System. All Rights Reserved.</p>
+        <p>Developed for College Campus Use</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" title="Back to Top">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+
+</body>
+
+</html>

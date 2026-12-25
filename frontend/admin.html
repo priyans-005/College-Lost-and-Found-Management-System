@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Lost and Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">Lost & Found</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="report-lost.html">Report Lost</a></li>
+            <li><a href="report-found.html">Report Found</a></li>
+            <li><a href="browse-items.html">Browse Items</a></li>
+            <li><a href="my-claims.html">My Claims</a></li>
+            <li><a href="admin.html" class="active">Admin</a></li>
+
+            <li id="loginNav">
+                <a href="login.html">Login</a>
+            </li>
+
+            <li id="registerNav">
+                <a href="register.html">Register</a>
+            </li>
+
+            <li id="logoutNav" style="display: none;">
+                <a href="#" id="logoutBtn">Logout</a>
+            </li>
+        </ul>
+
+    </nav>
+
+    <section class="browse-section">
+
+        <h1>Admin Dashboard</h1>
+
+        <p>Manage student claim requests.</p>
+        <!-- Admin Statistics -->
+        <div class="admin-stats">
+
+            <div class="stat-card">
+                <h3>Total Claims</h3>
+                <p id="totalClaims">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Claims</h3>
+                <p id="pendingClaims">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Reviewed Claims</h3>
+                <p id="reviewedClaims">0</p>
+            </div>
+
+        </div>
+
+        <h2>All Claim Requests</h2>
+
+        <!-- Claim Status Filter -->
+        <div class="filter-section">
+
+            <label for="claimFilter">Filter Claims:</label>
+
+            <select id="claimFilter">
+                <option value="All">All Claims</option>
+                <option value="Pending">Pending Claims</option>
+                <option value="Approved">Approved Claims</option>
+                <option value="Rejected">Rejected Claims</option>
+            </select>
+
+        </div>
+
+        <div id="adminClaimsContainer"></div>
+
+        <a href="index.html">Back to Home</a>
+
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Lost & Found Management System. All Rights Reserved.</p>
+        <p>Developed for College Campus Use</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" title="Back to Top">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+
+</body>
+
+</html>
